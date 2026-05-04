@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit a Ticket</title>
+    <style>
+        body { 
+            background-color: #FFF0F5; 
+            font-family: 'Comic Sans MS', cursive; 
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .main-container {
+            background-color: #ffffff; 
+            padding: 35px; 
+            border-radius: 25px; 
+            border: 4px solid #FFC0CB; 
+            width: 380px; 
+            box-shadow: 0 10px 25px rgba(255, 182, 193, 0.5);
+        }
+        h2 { color: #FF69B4; text-align: center; margin-top: 0; }
+        .input-group { margin-bottom: 15px; text-align: left; }
+        label { display: block; color: #FFB6C1; font-weight: bold; margin-bottom: 5px; }
+        input, select, textarea { 
+            width: 100%; 
+            padding: 12px; 
+            border: 2px solid #FFE4E1; 
+            border-radius: 15px; 
+            box-sizing: border-box; 
+            outline: none;
+        }
+        input:focus, textarea:focus { border-color: #FFB6C1; }
+        textarea { height: 80px; resize: none; }
+        button { 
+            background-color: #FFB6C1; 
+            color: white; 
+            border: none; 
+            padding: 15px; 
+            width: 100%; 
+            border-radius: 25px; 
+            font-weight: bold; 
+            cursor: pointer; 
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+        button:hover { background-color: #FF69B4; }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form action="/submit" method="post">
+            <h2>✨ Submit a Ticket ✨</h2>
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="Your Email Address" required>
+            </div>
+            <div class="input-group">
+                <label>Help Topic</label>
+                <select name="topic">
+                    <option value="Feedback">Feedback 🎀</option>
+                    <option value="General Inquiry">General Inquiry 💌</option>
+                    <option value="Report a Problem">Report a Problem ☁️</option>
+                    <option value="Report a Problem/Access Issue">Access Issue 🔑</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Message</label>
+                <textarea name="message" placeholder="Describe your issue..." required></textarea>
+            </div>
+            <button type="submit">Submit Ticket 🌸</button>
+        </form>
+    </div>
+</body>
+</html>
